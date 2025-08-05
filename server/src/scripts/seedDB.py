@@ -2,6 +2,8 @@ import json
 from datetime import datetime
 import random
 
+import utils.transport
+import utils.session
 def generate_filler_data(existing_data):
     filler_data = {}
 
